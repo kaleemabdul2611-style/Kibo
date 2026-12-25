@@ -1,0 +1,6 @@
+{
+  "name": "AETHER OS",
+  "description": "Advanced Personal AI Assistant with JARVIS Core, CHRONOS Intelligence, AI Chat, and Voice UI powered by Firebase AI Logic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
